@@ -53,7 +53,23 @@ body {
 
 /* ---------- Sections ---------- */
 .container {
+  padding-top: 60px;
+}
+/* First section sits below the fixed navbar */
+#aboutme {
   padding-top: 140px;
+}
+/* Nav links land below the fixed navbar instead of under it */
+#aboutme, #research, #education, #awards, #teaching, #workEx, #news {
+  scroll-margin-top: 70px;
+}
+/* No trailing gap after the last paragraph of a section */
+.container p:last-child {
+  margin-bottom: 0;
+}
+/* About Me photo column: keep icons spaced under the photo */
+#aboutme .col-md-3 img {
+  margin-bottom: 12px;
 }
 p {
   text-align: justify;
@@ -121,7 +137,7 @@ p {
 
 /* ---------- Footer ---------- */
 .footer {
-  margin-top: 140px;
+  margin-top: 80px;
 }
 footer {
   background-color: #2d2d30;
@@ -161,4 +177,14 @@ i.fab {
   position: relative;
   top: -1px;
   margin: 0 4px;
+}
+
+/* About Me: left-aligned text avoids wide gaps between linked words */
+#aboutme p {
+  text-align: left;
+}
+/* Keep each nav item on one line */
+.navbar-nav .nav-link {
+  white-space: nowrap;
+  letter-spacing: 1px;
 }
