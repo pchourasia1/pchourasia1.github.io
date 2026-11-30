@@ -516,7 +516,7 @@
             </li>
           </ul>
         </div>
-        <div class="col-md-4">
+        <div class="col-md-4" id="visitor-map">
           <script type="text/javascript" id="mmvst_globe" src="https://mapmyvisitors.com/globe.js?d=Tp1IixMH8afRLGsBOZgpw5rS2LcU21Gj3r3VYCfibHc"></script>
         </div>
       </div>
@@ -545,6 +545,18 @@
         document.getElementById("current_date").textContent =
           (d.getMonth() + 1) + "/" + d.getDate() + "/" + d.getFullYear();
       })();
+
+      // Visitor globe: if its data never loads, hide it instead of leaving an empty box
+      window.addEventListener('load', function () {
+        setTimeout(function () {
+          const box = document.getElementById('visitor-map');
+          const inner = box && box.querySelector('.mmvst_inner');
+          const dots = box && box.querySelector('.svg_points *');
+          if (box && (!inner || getComputedStyle(inner).display === 'none' || !dots)) {
+            box.style.display = 'none';
+          }
+        }, 8000);
+      });
 
       // Bootstrap 5 tooltips must be initialised explicitly
       document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(function (el) {
