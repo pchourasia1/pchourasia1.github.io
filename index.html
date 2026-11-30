@@ -517,7 +517,7 @@
           </ul>
         </div>
         <div class="col-md-4" id="visitor-map">
-          <script type="text/javascript" id="mmvst_globe" src="https://mapmyvisitors.com/globe.js?d=Tp1IixMH8afRLGsBOZgpw5rS2LcU21Gj3r3VYCfibHc"></script>
+          <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=90hJRKSYOqpi2qcH-LMNIz4WEu_BQ-G2m4dXxq1qfKg&amp;cl=ffffff&amp;w=a"></script>
         </div>
       </div>
     </div>
@@ -546,13 +546,11 @@
           (d.getMonth() + 1) + "/" + d.getDate() + "/" + d.getFullYear();
       })();
 
-      // Visitor globe: if its data never loads, hide it instead of leaving an empty box
+      // Visitor map: if it never renders, hide it instead of leaving an empty box
       window.addEventListener('load', function () {
         setTimeout(function () {
           const box = document.getElementById('visitor-map');
-          const inner = box && box.querySelector('.mmvst_inner');
-          const dots = box && box.querySelector('.svg_points *');
-          if (box && (!inner || getComputedStyle(inner).display === 'none' || !dots)) {
+          if (box && !box.querySelector('#mapmyvisitors-widget .mapmyvisitors-map svg')) {
             box.style.display = 'none';
           }
         }, 8000);
