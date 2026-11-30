@@ -4,218 +4,30 @@
     <title>Prakash Chourasia</title>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="HandheldFriendly" content="True">
-    
-    <!-- Copied from bootstrap 5 website -->
+    <meta name="description" content="Prakash Chourasia — Ph.D. student in Computer Science at Georgia State University. Research in machine learning, federated learning and bioinformatics.">
+    <link rel="icon" href="favicon.ico">
+
+    <!-- Bootstrap 5 -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
-    <!-- Google Icons Stylesheet -->
-    <link href="https://fonts.googleapis.com/css?family=Material+Icons|Material+Icons+Outlined|Material+Icons+Two+Tone|Material+Icons+Round|Material+Icons+Sharp" rel="stylesheet">
-    <!-- Font: -->
-    <link
-      href="https://fonts.googleapis.com/css?family=Source+Code+Pro"
-      rel="stylesheet"
-    />
+    <!-- Google Material Icons (only the two families used on the page) -->
+    <link href="https://fonts.googleapis.com/css?family=Material+Icons|Material+Icons+Outlined" rel="stylesheet">
+    <!-- Body font (style.css uses Open Sans) -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-<link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
   </head>
-  <style>
-      .iframe-container {
-        position: relative;
-        padding-bottom: 75%;
-        height: 0;
-        overflow: hidden;
-      
-      /*overflow: hidden;
-      /* 16:9 aspect ratio */
-      /*padding-top: 56.25%;
-      position: relative;*/
-    }
-    .iframe-container iframe {
 
-        position: absolute;
-        top:0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-       /*border: 0;
-       height: 100%;
-       left: 0;
-       position: absolute;
-       top: 0;
-       width: 100%;*/
-    }
-</style>
-
- <style>
-  .teach-table {
-    width: 80%;
-    border-collapse: collapse;
-    margin-top: 8px;
-  }
-  .teach-table td {
-    vertical-align: top;
-    padding: 6px 8px;
-  }
-  .teach-table tr:not(:last-child) td {
-    border-bottom: 1px solid #ccc;  /* separator line */
-  }
-  .course-col {
-    width: 70%;
-  }
-  .term-col {
-    width: 30%;
-    text-align: right;
-    white-space: nowrap;
-    font-weight: 500;
-  }
-</style>
-  
-  <!-- <style>
-
- html {
-  scroll-behavior: smooth;
-} 
- a:link { text-decoration: none; color: #15508f ;}
-a:visited { text-decoration: none; color: #15508f ;}
-a:hover { text-decoration: underline; }
-a:active { text-decoration: underline; }
-
-    @media (min-width: 1200px) {
-    .container{
-        max-width: 900px;
-    }
-}
-    body {
-      font-family: 'Open Sans', sans-serif;
-      /* font-family: "PT Sans", monospace; */
-      color: #3a424b;
-      padding-bottom: 80px;
-    }
-    .navbar {
-      padding-top: 15px;
-      padding-bottom: 15px;
-      border: 0;
-      border-radius: 0;
-      margin-bottom: 0;
-      font-size: 15px;
-      letter-spacing: 2px;
-    }
-    .navbar a:hover { text-decoration: none;}
-    .navbar-nav a:hover {
-      color: #15508f !important;
-      text-decoration: none;
-    }
-    .bg-1 {
-      background-color: #15508f; /* Green */
-      color: #ffffff;
-      width: auto;
-    }
-    .bg-2 {
-      background-color: #79b8fd; /* Green */
-      color: #ffffff;
-      width: auto;
-    }
-    .bg-3 {
-      background-color: #d2e6f9; /* Green */
-      color: #15508f;
-      width: auto;
-    }
-    .container {
-    padding-top: 140px;
-  }
-  p{
-    text-align: justify;
-  }
-
-  /* Add a dark background color to the footer */
-  .footer{
-    margin-top: 140px;
-  }
-  footer {
-        background-color: #2d2d30;
-        color: #f5f5f5;
-        padding-top: 12px;
-        padding-left: 52px;
-        padding-right: 52px;
-        padding-bottom: 52px;
-    }
-    
-    footer a {
-        color: #f5f5f5;
-    }
-    footer i {
-        color: #f5f5f5;
-    }
-    .footer a:link { 
-      text-decoration: none; 
-      color: #f5f5f5 ;
-      }
-    .footer a:visited {
-        color: #f5f5f5;
-        text-decoration: none;
-    }
-    .footer a:hover {
-        color: #777;
-        text-decoration: none;
-    }
-    footer a:hover {
-        color: #777;
-        text-decoration: none;
-    }
-    .center {
-  text-align: center
-  }
-  .copyright {
-    float: left;
-}
-
-.social { 
-    float: right;
-}
-  /* i.material-icons {
-    font-size: 16px;
-    vertical-align: middle;
-    text-align: center;
-    position: relative;
-    top: -1px;
-  } */
-  i.material-icons-outlined {
-    font-size: 14px;
-    text-align: center;
-    position: relative;
-    top: -1px;
-  }
-  i.fas{
-    font-size: 20px;
-    vertical-align: middle;
-    text-align: center;
-    position: relative;
-    top: -1px;
-  }
-  i.fab{
-    font-size: 20px;
-    vertical-align: middle;
-    text-align: center;
-    position: relative;
-    top: -1px;
-  }
- </style> -->
-  <body id="mypage" data-bs-spy="scroll" data-bs-target=".navbar" data-offset="50">
+  <body id="mypage" data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="120">
     <!-- Navigation Bar Starts -->
     <nav class="navbar navbar-expand-lg fixed-top navbar-dark bg-dark px-3">
-      <div class="container-fluid" style="color: white; text-decoration: none;">
-        <!-- <a class="navbar-brand" href="#">
-          <img
-            src="logo_.png"
-            width="120"
-            alt=""
-            class="d-inline-block align-text-center"
-          /> -->
-        Prakash Chourasia <br>
-        M: +1-404-314-8256 <br> 
-        E: pchourasia1@student.gsu.edu | <br> &ensp;&nbsp;  learningprakash@gmail.com 
-        
-        </a>
+      <div class="container-fluid">
+        <div class="navbar-text nav-contact">
+          <a class="navbar-brand" href="#mypage">Prakash Chourasia</a><br>
+          M: +1-404-314-8256<br>
+          E: <a href="mailto:pchourasia1@student.gsu.edu">pchourasia1@student.gsu.edu</a> |
+          <a href="mailto:learningprakash@gmail.com">learningprakash@gmail.com</a>
+        </div>
         <button
           class="navbar-toggler"
           type="button"
@@ -229,563 +41,472 @@ a:active { text-decoration: underline; }
         </button>
 
         <div class="collapse navbar-collapse" id="navbarSupportedContent">
-          <ul class="navbar-nav ms-auto nav-flex-icons">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#aboutme">About Me</a></li>
+            <li class="nav-item"><a class="nav-link" href="#research">Research</a></li>
+            <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+            <li class="nav-item"><a class="nav-link" href="#awards">Awards</a></li>
+            <li class="nav-item"><a class="nav-link" href="#teaching">Teaching</a></li>
+            <li class="nav-item"><a class="nav-link" href="#workEx">WorkEx</a></li>
             <li class="nav-item">
-              <a class="nav-link" href="#aboutme">About Me</a>
+              <a class="nav-link" href="Prakash_Chourasia_CV.pdf" target="_blank" rel="noopener">CV<i class="material-icons-outlined" aria-hidden="true">open_in_new</i></a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#research">Research</a>
+              <a class="nav-link" href="https://scholar.google.com/citations?user=ZYi1fZgAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#education">Education</a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" href="#awards">Awards</a>
-              </li>
-            <li class="nav-item">
-                <a class="nav-link" href="#teaching">Teaching</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#workEx">WorkEx</a>
-          </li>                    
-            <li class="nav-item">
-                  <a class="nav-link" href="Prakash_Chourasia_CV.pdf" target="_blank">CV<i class="material-icons-outlined">open_in_new</i></a>
-                  <!-- <a class="nav-link" href="#resume">Resume</a> -->
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="https://scholar.google.com/citations?user=ZYi1fZgAAAAJ&hl=en" target="_blank">Google Scholar</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#news">Conferences</a>
-          </li>
-
-            <!-- <li class="nav-item dropdown">
-              <a
-                class="nav-link dropdown-toggle"
-                href="#"
-                id="navbarDropdown"
-                role="button"
-                data-toggle="dropdown"
-                aria-haspopup="true"
-                aria-expanded="false"
-              >
-                Dropdown
-              </a>
-              <div class="dropdown-menu" aria-labelledby="navbarDropdown">
-                <a class="dropdown-item" href="#">Action</a>
-                <a class="dropdown-item" href="#">Another action</a>
-                <div class="dropdown-divider"></div>
-                <a class="dropdown-item" href="#">Something else here</a>
-              </div>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link disabled" href="#">Disabled</a>
-            </li>
-          </ul> -->
-          <!-- <form class="form-inline my-2 my-lg-0">
-            <input
-              class="form-control mr-sm-2"
-              type="search"
-              placeholder="Search"
-              aria-label="Search"
-            />
-            <button class="btn btn-outline-success my-2 my-sm-0" type="submit">
-              Search
-            </button>
-          </form> -->
+            <li class="nav-item"><a class="nav-link" href="#news">Conferences</a></li>
+          </ul>
         </div>
       </div>
     </nav>
 
 
-    <!--########## ABOUT_ME ##########-->
-  <div id = "aboutme"class="container" >
-    <div class = "row">
+    <!--########## ABOUT ME ##########-->
+    <div id="aboutme" class="container">
+      <div class="row">
         <div class="col-md-3 center">
-            <img src="prakash2-headshot.jpg" alt="me" class="rounded-circle" width=160 align="center">
-            <!-- <i class="material-icons">tweet</i></a> -->
-            <br>
-            <!-- <div class = "social-icons" align="center"> -->
-            <span><a href="mailto:pchourasia1@student.gsu.edu" target="_blank" rel="noopener noreferrer"><i class="fas fa-envelope"></i></a></span>
-            <!-- <span><a href="https://www.twitter.com"><i class="fab
-              fa-twitter"></i></a></span> -->
-            <span><a href="https://github.com/pchourasia1" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a></span>
-            <span><a href="https://www.linkedin.com/in/prakash-chourasia-72870221/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a></span>
-            <span><a href="https://www.youtube.com/channel/UCpHg2e59dE332Cs_ADLl08g" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a></span> 
-          <!-- </div> -->
+          <img src="prakash2-headshot.jpg" alt="Photo of Prakash Chourasia" class="rounded-circle" width="160">
+          <br>
+          <span><a href="mailto:pchourasia1@student.gsu.edu" aria-label="Email"><i class="fas fa-envelope"></i></a></span>
+          <span><a href="https://github.com/pchourasia1" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a></span>
+          <span><a href="https://www.linkedin.com/in/prakash-chourasia-72870221/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a></span>
+          <span><a href="https://www.youtube.com/channel/UCpHg2e59dE332Cs_ADLl08g" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a></span>
         </div>
-            <div class="col-md-9">
-                  <h2>About Me</h2>
-                <p>I am Prakash Chourasia, Ph.D Graduate student advised by <a href="https://cas.gsu.edu/profile/murray-patterson/" target="_blank"> Dr. Murray Patterson</a> at the <a href="https://csds.gsu.edu/" target="_blank">Department of Computer Science</a> at Georgia State University</a>.</p>  
-                <p> My research interest are in the fields of Machine Learning, Artificial Intelligence, Data Mining, Federated Learning, Representation learning, Kernel methods,
-                  Algorithms, Bioinformatics, Drug Discovery, and Health data. My current research focuses on developing ML/AI techniques in the field of bioinformatics. </p> 
-                
-              </div>
-          
+        <div class="col-md-9">
+          <h2>About Me</h2>
+          <p>I am Prakash Chourasia, a Ph.D. student advised by <a href="https://cas.gsu.edu/profile/murray-patterson/" target="_blank" rel="noopener">Dr. Murray Patterson</a> at the <a href="https://csds.gsu.edu/" target="_blank" rel="noopener">Department of Computer Science</a> at Georgia State University.</p>
+          <p>My research interests are in the fields of Machine Learning, Artificial Intelligence, Data Mining, Federated Learning, Representation Learning, Kernel Methods,
+            Algorithms, Bioinformatics, Drug Discovery, and Health Data. My current research focuses on developing ML/AI techniques in the field of bioinformatics.</p>
+        </div>
       </div>
-      <div class = "row">
+      <div class="row">
         <div class="col-md-12">
-          <p>I am an aspiring Research Professional, well equipped with practical and innovative solutions. I am a staunch believer that diligence and determination with a focused goal are necessary for the long run.</p>  
-          <p>Previously, I earned my Masters Degree in Computer Science from <a href="https://csds.gsu.edu/" target="_blank">Georgia State University</a> in 2014-16.  I have 5+ years of experience in Software/IT Industry. I worked at <a href="https://www.amerisave.com/" target="_blank">Amerisave Mortgage Corporation.</a> and <a href="https://www.incomm.com/" target="_blank">Incomm</a> as a Software Engineer.
-              I received my Bachelors of Engineering in Information Technology from <a href ="https://www.rgpv.ac.in/" target="_blank">Rajiv Gandhi Technical University</a>, Bhopal, India.
+          <p>I am an aspiring Research Professional, well equipped with practical and innovative solutions. I am a staunch believer that diligence and determination with a focused goal are necessary for the long run.</p>
+          <p>Previously, I earned my Master's Degree in Computer Science from <a href="https://csds.gsu.edu/" target="_blank" rel="noopener">Georgia State University</a> in 2014-16. I have 5+ years of experience in the Software/IT Industry. I worked at <a href="https://www.amerisave.com/" target="_blank" rel="noopener">Amerisave Mortgage Corporation</a> and <a href="https://www.incomm.com/" target="_blank" rel="noopener">InComm</a> as a Software Engineer.
+            I received my Bachelor of Engineering in Information Technology from <a href="https://www.rgpv.ac.in/" target="_blank" rel="noopener">Rajiv Gandhi Technical University</a>, Bhopal, India.</p>
         </div>
-          
       </div>
     </div>
-      <!--########## RESEARCH ##########-->
+
+    <!--########## RESEARCH ##########-->
     <div id="research" class="container">
-        <div class = "row">
-      <div class="col-md-12">
-        <h2>Research</h2>
-        <p>My main areas of interest are in the fields of Machine Learning, Artificial Intelligence, Data Mining, Federated Learning, Representation learning, Kernel methods,
-          Algorithms, Bioinformatics, Drug Discovery, and Health data. My current research focuses on developing ML/AI techniques in the field of bioinformatics. Broadly, I'm interested in Artificial Intelligence, Machine Learning, Drug Discovery and Federated Learning.</p>
+      <div class="row">
+        <div class="col-md-12">
+          <h2>Research</h2>
+          <p>My main areas of interest are in the fields of Machine Learning, Artificial Intelligence, Data Mining, Federated Learning, Representation Learning, Kernel Methods,
+            Algorithms, Bioinformatics, Drug Discovery, and Health Data. My current research focuses on developing ML/AI techniques in the field of bioinformatics. Broadly, I'm interested in Artificial Intelligence, Machine Learning, Drug Discovery and Federated Learning.</p>
 
-        <h5>
-          Publications - 
-        </h5>
-        <br>
-        <h4> Conference Papers</h4>
-        <ol>
-         <li> 
-          	<b>Prakash Chourasia</b>, Sarwan Ali and Murray Patterson.``Evaluating $\delta$-Hyperbolicity of LLM Embeddings for Personalized Health Recommendations" IEEE Bigdata 2025 (Under Review)
-          </li>
-          
-          <li>
-          	<b>Prakash Chourasia</b>, Sajjad Fouladvand.``Patient Real-World Data Representation and Clustering using Large Language Models" ICLR 2025 (Under Review)
-          </li>
-          <li> 
-          	Sarwan Ali, Haris Mansoor, <b>Prakash Chourasia</b>, and Murray Patterson.``Computing Gram Matrix for SMILES Strings using  RDKFingerprint and Sinkhorn-Knopp Algorithm" ISBRA 2025 (Under Review) 
-          </li>
-          <li>
-          	Taslim Murad, <b>Prakash Chourasia</b>, Sarwan Ali and Murray Patterson.``Neuromorphic Spiking Neural Network Based Classification of COVID-19 Spike Sequences" ISBRA 2025
-          </li>
-          <li>
-          	Sarwan Ali, Tamkanat E Ali, <b>Prakash Chourasia</b>, and Murray Patterson. ''Position specific scoring is all you need? Revisiting protein sequence classification tasks"  RECOMB-CG 2025,   <FONT color=red>``A rank conference</FONT>.
-          <a href="https://arxiv.org/pdf/2410.12655?" target="_blank">[PDF]</a>
-           </li>       
-          <li> 
-          	Sarwan Ali, <b>Prakash Chourasia</b>, Haris Mansoor, and Murray Patterson. ''MIK: Modified Isolation Kernel for Biological Sequence Visualization, Classification, and Clustering"  ML4H 2024,   <FONT color=red>``A rank conference</FONT>.
-                  <a href="https://arxiv.org/abs/2410.15688}{[\textcolor{blue}{PDF}]}
-          </li>        
-          <li> 
-          	<b>Prakash Chourasia</b>, Heramb Lonkar, Sarwan Ali, and Murray Patterson.``EPIC: Enhancing Privacy through Iterative Collaboration"  SIMBig 2024, 
-                  <a href="https://arxiv.org/abs/2411.05167}{[\textcolor{blue}{PDF}]}
-          </li>        
-          <li>
-          	<b>Prakash Chourasia</b>, Tamkanat E Ali, Sarwan Ali, and Murray Patterson.``DWFL: Enhancing Federated Learning through Dynamic Weights" SIMBig 2024, <a href="https://arxiv.org/abs/2411.05173" target="_blank">[PDF]</a>
-          </li>
-          <li> 
-          	Sarwan Ali, Haris Mansoor, <b>Prakash Chourasia</b>, Imdad Ullah Khan, and Murray Patterson.``Preserving Hidden Hierarchical Structures: Poincaré Distance for Enhanced Genomic Sequence Analysis" SIMBig 2024, <a href="https://www.biorxiv.org/content/10.1101/2024.10.11.617848v1" target="_blank">[PDF]</a> 
-          </li>
-          <li> 
-          	Sarwan Ali, <b>Prakash Chourasia</b>, and Murray Patterson. ''DeepPWM-BindingNet: Unleashing Binding Prediction with Combined Sequence and PWM Features"  ICONIP 2024, <FONT color=red>``A rank conference</FONT>. <a href="https://www.biorxiv.org/content/10.1101/2024.08.21.609040v2" target="_blank">[PDF]</a> 
-          </li>
-          <li>
-          	Taslim Murad, <b>Prakash Chourasia</b>, Sarwan Ali, and Murray Patterson.``Advancing Protein-DNA Binding Site Prediction" ICONIP 2024
-          </li>
-          
-          <li>
-            Sarwan Ali, Haris Mansoor, <b>Prakash Chourasia</b>, Yasir Ali, and Murray Patterson.``Gaussian Beltrami-Klein Model for Protein Sequence Classification: A Hyperbolic Approach"  ISBRA 2024
-          </li>
-          <li>
-            Sarwan Ali, Madiha Shabbir, Haris Mansoor,  <b>Prakash Chourasia</b> and Murray Patterson. "Elliptic Geometry-Based Kernel Matrix for Improved Biological Sequence Classification" IEEE WCCI / IJCNN 2024 (preprint)  <FONT color=red>"A rank conference" </FONT>
-          </li>
-          <li>
-            Sarwan Ali, Tamkanat Ali, <b>Prakash Chourasia</b>, and Murray Patterson."A Universal Non-Parametric Approach For Improved Molecular Sequence Analysis" PAKDD 2024 (preprint) <FONT color=red>"A rank conference" </FONT>
-          </li>
-          <li>
-            Zahra Tayebi, Sarwan Ali, <b>Prakash Chourasia</b>, Taslim Murad, and Murray Patterson. "T Cell Receptor Protein Sequences and Sparse Coding: A Novel Approach to Cancer Classification." ICONIP (2023), <FONT color=red>"A rank conference" </FONT>
-            <a href="https://arxiv.org/abs/2304.13145" style="color: blue;" target="_blank">[PDF]</a>
-          </li>
-          <li>
-            <b>Prakash Chourasia</b>, Taslim Murad, Zahra Tayebi, Sarwan Ali, and Murray Patterson. ``Laws of Federated Learning for Bioinformatics" The International Conference on Information Management and Big Data (SIMBiG) 2023 <FONT color=red>"Best Paper Award" </FONT>.
-          </li>
-          <li>
-            Sarwan Ali, <b>Prakash Chourasia</b>, and Murray Patterson.``Expanding Chemical Representation with k-mers and Fragment-based Fingerprints for Molecular Fingerprinting"  The International Conference on Information Management and Big Data (SIMBiG) 2023
-          </li>
-          <li>
-            <b>Prakash Chourasia</b>, Taslim Murad, Sarwan Ali, and Murray Patterson. "Enhancing t-SNE Performance for Biological Sequencing Data through Kernel Selection."  International Symposium on Bioinformatics Research and Applications, (ISBRA) 2023.
-          </li>
-          <li>
-            Sarwan Ali, <b>Prakash Chourasia</b> and Murray Patterson. "PDB2Vec: Using 3D Structural Information For Improved Protein Analysis"  International Symposium on Bioinformatics Research and Applications, (ISBRA) 2023.
-          </li>
-          <li> 
-            Sarwan Ali, Haris Mansoor, <b>Prakash Chourasia</b> and Murray Patterson. "Hist2Vec: Kernel-Based Embeddings for Biological Sequence Classification."  International Symposium on Bioinformatics Research and Applications, (ISBRA) 2023.
-          </li>
-          <li>
-            <b>Prakash Chourasia</b>, Zahra Tayebi, Sarwan Ali, and Murray Patterson. ''Empowering Pandemic Response with Federated Learning for Protein Sequence Data Analysis." In 2023 International Joint Conference on Neural Networks (IJCNN), pp. 01-08. IEEE, 2023,  <FONT color=red>"A rank conference"</FONT> 
-            <a href="https://ieeexplore.ieee.org/abstract/document/10191721" style="color: blue;" target="_blank">[PDF]</a>
-            <a href="https://github.com/pchourasia1/pchourasia1.github.io/blob/main/Slides/Presentation_Federated_Learning_IJCNN_2023.pdf" style="color: blue;" target="_blank">[Slides]</a>
-          </li>
-          <li>
-            Sarwan Ali, <b>Prakash Chourasia</b>, and Murray Patterson. ''When Biology has Chemistry: Solubility And Drug Subcategory Prediction using SMILES Strings." International Conference on Learning Representation (ICLR), 2023,  <FONT color=red>``A* rank conference"</FONT> 
-            <a href="https://openreview.net/forum?id=28si4RXwDt1" style="color: blue;" target="_blank">[PDF]</a>
-          </li>
-          <li>
-            Ali, Sarwan, Babatunde Bello, <b>Prakash Chourasia</b>, Ria Thazhe Punathil, Pin-Yu Chen, Imdad Ullah Khan, and Murray Patterson. ``Virus2Vec: Viral Sequence Classification Using Machine Learning."  Conference on Health, Inference, and Learning (CHIL 2023),  <FONT color=red>``Selected for Oral presentation (12\% acceptance rate)"</FONT>  
-            <a href="https://arxiv.org/abs/2304.12328" style="color: blue;" target="_blank">[PDF]</a>
-            <a href="https://github.com/pchourasia1/pchourasia1.github.io/blob/main/Slides/Presentation_Virus2Vec_CHIL_2023.pdf" style="color: blue;" target="_blank">[Slides]</a>
-          </li>
-          <li>
-            Taslim Murad*, <b>Prakash Chourasia*</b>, Sarwan Ali*, and Murray Patterson. ``Hashing2vec: Fast embedding generation for sars-cov-2 spike sequence classification." In Asian Conference on Machine Learning (ACML 2023), pp. 754-769, 2023.  <FONT color=red>(32\% acceptance rate)</FONT> 
-            <b>*Equal Contribution</b>
-            <a href="https://proceedings.mlr.press/v189/taslim23a.html" style="color: blue;" target="_blank">[PDF]</a>
-          </li>
-          <li>
-            Prakash Chourasia, Sarwan Ali, Murray Patterson.``Effect of Informative Initialization on the Quality of t-SNE For Biological Sequences" IEEE BigData 2022.
-            <FONT color=red>(18.6\% acceptance rate)</FONT>
-            <a href="https://ieeexplore.ieee.org/abstract/document/10020217" style="color: blue;" target="_blank">[PDF]</a>
-            <a href="https://github.com/pchourasia1/pchourasia1.github.io/blob/main/Slides/BigD847-chourasia.pdf" style="color: blue;" target="_blank">[Slides]</a>  
-          </li>          
-          <li>
-            Sarwan Ali, Taslim Murad, <b>Prakash Chourasia</b> and Murray Patterson. ``Spike2Signal: Classifying Coronavirus Spike Sequences with Deep Learning". In the IEEE Eight International Conference on Big Data Computing Service and Applications (Big Data Service) 2022.
-          </li>
-          <li>
-            Prakash Chourasia, Sarwan Ali, Simone Ciccolella, Gianluca Della Vedova, and Murray Patterson. `` Clustering SARS-CoV-2 variants from raw high-throughput sequencing read data". In the 11th International Conference on Computational Advances in Bio and medical Sciences, ICCABS (2021).
-          </li>
-        </ol>
+          <h3 class="h5 mt-4">Publications</h3>
 
-        <h4> Journals </h4>
-        <ol>
-         <li> 
-          	Taslim Murad, <b>Prakash Chourasia</b>, Sarwan Ali, and Murray Patterson.``DANCE: Deep Learning-Assisted Analysis of Protein Sequences Using Chaos Enhanced Kaleidoscopic Images" JCB 2025 
-          </li>        
-          <li> 
-          	Sarwan Ali, Tamkanat E Ali, <b>Prakash Chourasia</b>, and Murray Patterson. ''Compression and $k$-mer based Approach For Anticancer Peptide Analysis"  TCBB (Under Review)
-          </li>
-          <li> 
-          	Sarwan Ali, <b>Prakash Chourasia</b>, Bipin Koirala, and Murray Patterson. ''Approximate CCP-Based Protein Sequence Analysis"  TCBB 2025  
-                  <FONT color=red>Impact Factor: 3.6 (2023)</FONT> 
-          </li>
-          <li> 
-          	Sarwan Ali, Tamkanat E Ali, Haris Mansoor, <b>Prakash Chourasia</b>, and Murray Patterson. ''Hist2Vec: A histogram and kernel-based embedding method for molecular sequence analysis" Expert Systems with Applications (2025): 126859.
-                  <FONT color=red>Impact Factor: 7.5</FONT>  <a href="https://www.sciencedirect.com/science/article/pii/S0957417425004816" style="color: blue;" target="_blank">[PDF]</a>. 
-          </li>    
-          <li> 
-          	Sarwan Ali, Madiha Shabbir, Haris Mansoor, <b>Prakash Chourasia</b> and Murray Patterson.``Elliptic Geometry-Based Kernel Matrix for Improved Biological Sequence Classification"  Knowledge-Based Systems Volume 304, Nov 2024, 
-                  <FONT color=red>Impact Factor: 7.2</FONT>  <a href="https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fkwnsfk27.r.eu-west-1.awstrack.me%2FL0%2Fhttps%3A%252F%252Fauthors.elsevier.com%252Fc%252F1jk-Y3OAb9C~n~%2F1%2F01020191dbf7d2c8-21210483-5cc6-4132-b8b8-5005b3b56eb4-000000%2FfubYE2AsAeFo65JrYneVV5R87b0%3D390&data=05%7C02%7Cpchourasia1%40student.gsu.edu%7Cca2b8c31566241524ed308dcd196795f%7C704d822c358a47849a1649e20b75f941%7C0%7C1%7C638615691431952807%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=WToFzAwBnaustUOxr%2FXbSaUZjHtHb8MhlT7dy4CrYxg%3D&reserved=0" style="color: blue;" target="_blank">[PDF]</a>
-          </li>
-          <li> 
-          	Sarwan Ali, <b>Prakash Chourasia</b>,  and Murray Patterson.``When Protein Structure Embedding Meets Large Language Models" MDPI Genes 2024
-                   <FONT color=red>Impact Factor:  3.5</FONT> <a href="https://www.mdpi.com/2073-4425/15/1/25" style="color: blue;" target="_blank">[PDF]</a>. 
-          </li>        
-          <li> 
-          	Sarwan Ali, <b>Prakash Chourasia</b>,  and Murray Patterson.``From PDB Files to Protein Features: A Comparative Analysis of PDB Bind and STCRDAB datasets"  Medical & Biological Engineering & Computing 2024
-             <FONT color=red>Impact Factor: 3.2</FONT>  <a href="https://link.springer.com/article/10.1007/s11517-024-03074-3" style="color: blue;" target="_blank">[PDF]</a>.
-          </li> 
-          <li> 
-          	<b>Prakash Chourasia</b>, Sarwan Ali, Simone Ciccolella, Gianluca Della Vedova, and Murray Patterson. ``Reads2vec: Efficient embedding of raw high-throughput sequencing reads data." Journal of Computational Biology 30, no. 4 (2023): 469-491 
-                 <FONT color=red>Impact Factor: 1.7</FONT> <a href="https://link.springer.com/chapter/10.1007/978-3-031-17531-2_11" style="color: blue;" target="_blank">[PDF]</a>. 
-          </li>        
-          <li> 
-          	Sarwan Ali, <b>Prakash Chourasia</b>, Zahra Tayebi, Babatunde Bello, and Murray Patterson. "ViralVectors: Compact and Scalable Alignment-free Virome Feature Generation" Medical \& Biological Engineering \& Computing 2023
-             <FONT color=red>Impact Factor: 3.2</FONT> <a href="https://arxiv.org/abs/2304.02891" style="color: blue;" target="_blank">[PDF]</a>. 
-          </li> 
-          <li> 
-          	Sarwan Ali, Babatunde Bello, <b>Prakash Chourasia</b>, Ria Thazhe Punathil, Yijing Zhou, and Murray Patterson. ``PWM2Vec: An Efficient Embedding Approach for Viral Host Specification from Coronavirus Spike Sequences." MDPI Biology 2022.
-             <FONT color=red>Impact Factor:  5.07</FONT>  <a href="https://www.mdpi.com/2079-7737/11/3/418" style="color: blue;" target="_blank">[PDF]</a>. 
-          </li>
-        </ol>
+          <h4 class="mt-3">Conference Papers</h4>
+          <ol class="pubs">
+            <li>
+              <b>Prakash Chourasia</b>, Sarwan Ali and Murray Patterson. “Evaluating δ-Hyperbolicity of LLM Embeddings for Personalized Health Recommendations” IEEE BigData 2025 (Under Review)
+            </li>
+            <li>
+              <b>Prakash Chourasia</b>, Sajjad Fouladvand. “Patient Real-World Data Representation and Clustering using Large Language Models” ICLR 2025 (Under Review)
+            </li>
+            <li>
+              Sarwan Ali, Haris Mansoor, <b>Prakash Chourasia</b>, and Murray Patterson. “Computing Gram Matrix for SMILES Strings using RDKFingerprint and Sinkhorn-Knopp Algorithm” ISBRA 2025 (Under Review)
+            </li>
+            <li>
+              Taslim Murad, <b>Prakash Chourasia</b>, Sarwan Ali and Murray Patterson. “Neuromorphic Spiking Neural Network Based Classification of COVID-19 Spike Sequences” ISBRA 2025
+            </li>
+            <li>
+              Sarwan Ali, Tamkanat E Ali, <b>Prakash Chourasia</b>, and Murray Patterson. “Position specific scoring is all you need? Revisiting protein sequence classification tasks” RECOMB-CG 2025, <span class="note">“A” rank conference</span>.
+              <a href="https://arxiv.org/pdf/2410.12655" target="_blank" rel="noopener">[PDF]</a>
+            </li>
+            <li>
+              Sarwan Ali, <b>Prakash Chourasia</b>, Haris Mansoor, and Murray Patterson. “MIK: Modified Isolation Kernel for Biological Sequence Visualization, Classification, and Clustering” ML4H 2024, <span class="note">“A” rank conference</span>.
+              <a href="https://arxiv.org/abs/2410.15688" target="_blank" rel="noopener">[PDF]</a>
+            </li>
+            <li>
+              <b>Prakash Chourasia</b>, Heramb Lonkar, Sarwan Ali, and Murray Patterson. “EPIC: Enhancing Privacy through Iterative Collaboration” SIMBig 2024,
+              <a href="https://arxiv.org/abs/2411.05167" target="_blank" rel="noopener">[PDF]</a>
+            </li>
+            <li>
+              <b>Prakash Chourasia</b>, Tamkanat E Ali, Sarwan Ali, and Murray Patterson. “DWFL: Enhancing Federated Learning through Dynamic Weights” SIMBig 2024, <a href="https://arxiv.org/abs/2411.05173" target="_blank" rel="noopener">[PDF]</a>
+            </li>
+            <li>
+              Sarwan Ali, Haris Mansoor, <b>Prakash Chourasia</b>, Imdad Ullah Khan, and Murray Patterson. “Preserving Hidden Hierarchical Structures: Poincaré Distance for Enhanced Genomic Sequence Analysis” SIMBig 2024, <a href="https://www.biorxiv.org/content/10.1101/2024.10.11.617848v1" target="_blank" rel="noopener">[PDF]</a>
+            </li>
+            <li>
+              Sarwan Ali, <b>Prakash Chourasia</b>, and Murray Patterson. “DeepPWM-BindingNet: Unleashing Binding Prediction with Combined Sequence and PWM Features” ICONIP 2024, <span class="note">“A” rank conference</span>. <a href="https://www.biorxiv.org/content/10.1101/2024.08.21.609040v2" target="_blank" rel="noopener">[PDF]</a>
+            </li>
+            <li>
+              Taslim Murad, <b>Prakash Chourasia</b>, Sarwan Ali, and Murray Patterson. “Advancing Protein-DNA Binding Site Prediction” ICONIP 2024
+            </li>
+            <li>
+              Sarwan Ali, Haris Mansoor, <b>Prakash Chourasia</b>, Yasir Ali, and Murray Patterson. “Gaussian Beltrami-Klein Model for Protein Sequence Classification: A Hyperbolic Approach” ISBRA 2024
+            </li>
+            <li>
+              Sarwan Ali, Madiha Shabbir, Haris Mansoor, <b>Prakash Chourasia</b> and Murray Patterson. “Elliptic Geometry-Based Kernel Matrix for Improved Biological Sequence Classification” IEEE WCCI / IJCNN 2024 (preprint) <span class="note">“A” rank conference</span>
+            </li>
+            <li>
+              Sarwan Ali, Tamkanat Ali, <b>Prakash Chourasia</b>, and Murray Patterson. “A Universal Non-Parametric Approach For Improved Molecular Sequence Analysis” PAKDD 2024 (preprint) <span class="note">“A” rank conference</span>
+            </li>
+            <li>
+              Zahra Tayebi, Sarwan Ali, <b>Prakash Chourasia</b>, Taslim Murad, and Murray Patterson. “T Cell Receptor Protein Sequences and Sparse Coding: A Novel Approach to Cancer Classification.” ICONIP (2023), <span class="note">“A” rank conference</span>
+              <a href="https://arxiv.org/abs/2304.13145" target="_blank" rel="noopener">[PDF]</a>
+            </li>
+            <li>
+              <b>Prakash Chourasia</b>, Taslim Murad, Zahra Tayebi, Sarwan Ali, and Murray Patterson. “Laws of Federated Learning for Bioinformatics” The International Conference on Information Management and Big Data (SIMBig) 2023 <span class="note">Best Paper Award</span>.
+            </li>
+            <li>
+              Sarwan Ali, <b>Prakash Chourasia</b>, and Murray Patterson. “Expanding Chemical Representation with k-mers and Fragment-based Fingerprints for Molecular Fingerprinting” The International Conference on Information Management and Big Data (SIMBig) 2023
+            </li>
+            <li>
+              <b>Prakash Chourasia</b>, Taslim Murad, Sarwan Ali, and Murray Patterson. “Enhancing t-SNE Performance for Biological Sequencing Data through Kernel Selection.” International Symposium on Bioinformatics Research and Applications (ISBRA) 2023.
+            </li>
+            <li>
+              Sarwan Ali, <b>Prakash Chourasia</b> and Murray Patterson. “PDB2Vec: Using 3D Structural Information For Improved Protein Analysis” International Symposium on Bioinformatics Research and Applications (ISBRA) 2023.
+            </li>
+            <li>
+              Sarwan Ali, Haris Mansoor, <b>Prakash Chourasia</b> and Murray Patterson. “Hist2Vec: Kernel-Based Embeddings for Biological Sequence Classification.” International Symposium on Bioinformatics Research and Applications (ISBRA) 2023.
+            </li>
+            <li>
+              <b>Prakash Chourasia</b>, Zahra Tayebi, Sarwan Ali, and Murray Patterson. “Empowering Pandemic Response with Federated Learning for Protein Sequence Data Analysis.” In 2023 International Joint Conference on Neural Networks (IJCNN), pp. 01-08. IEEE, 2023, <span class="note">“A” rank conference</span>
+              <a href="https://ieeexplore.ieee.org/abstract/document/10191721" target="_blank" rel="noopener">[PDF]</a>
+              <a href="https://github.com/pchourasia1/pchourasia1.github.io/blob/main/Slides/Presentation_Federated_Learning_IJCNN_2023.pdf" target="_blank" rel="noopener">[Slides]</a>
+            </li>
+            <li>
+              Sarwan Ali, <b>Prakash Chourasia</b>, and Murray Patterson. “When Biology has Chemistry: Solubility And Drug Subcategory Prediction using SMILES Strings.” International Conference on Learning Representations (ICLR), 2023, <span class="note">“A*” rank conference</span>
+              <a href="https://openreview.net/forum?id=28si4RXwDt1" target="_blank" rel="noopener">[PDF]</a>
+            </li>
+            <li>
+              Sarwan Ali, Babatunde Bello, <b>Prakash Chourasia</b>, Ria Thazhe Punathil, Pin-Yu Chen, Imdad Ullah Khan, and Murray Patterson. “Virus2Vec: Viral Sequence Classification Using Machine Learning.” Conference on Health, Inference, and Learning (CHIL 2023), <span class="note">Selected for Oral presentation (12% acceptance rate)</span>
+              <a href="https://arxiv.org/abs/2304.12328" target="_blank" rel="noopener">[PDF]</a>
+              <a href="https://github.com/pchourasia1/pchourasia1.github.io/blob/main/Slides/Presentation_Virus2Vec_CHIL_2023.pdf" target="_blank" rel="noopener">[Slides]</a>
+            </li>
+            <li>
+              Taslim Murad*, <b>Prakash Chourasia*</b>, Sarwan Ali*, and Murray Patterson. “Hashing2vec: Fast embedding generation for SARS-CoV-2 spike sequence classification.” In Asian Conference on Machine Learning (ACML 2022), pp. 754-769, 2022. <span class="note">(32% acceptance rate)</span>
+              <b>*Equal Contribution</b>
+              <a href="https://proceedings.mlr.press/v189/taslim23a.html" target="_blank" rel="noopener">[PDF]</a>
+            </li>
+            <li>
+              <b>Prakash Chourasia</b>, Sarwan Ali, Murray Patterson. “Effect of Informative Initialization on the Quality of t-SNE For Biological Sequences” IEEE BigData 2022.
+              <span class="note">(18.6% acceptance rate)</span>
+              <a href="https://ieeexplore.ieee.org/abstract/document/10020217" target="_blank" rel="noopener">[PDF]</a>
+              <a href="https://github.com/pchourasia1/pchourasia1.github.io/blob/main/Slides/BigD847-chourasia.pdf" target="_blank" rel="noopener">[Slides]</a>
+            </li>
+            <li>
+              Sarwan Ali, Taslim Murad, <b>Prakash Chourasia</b> and Murray Patterson. “Spike2Signal: Classifying Coronavirus Spike Sequences with Deep Learning”. In the IEEE Eighth International Conference on Big Data Computing Service and Applications (BigDataService) 2022.
+            </li>
+            <li>
+              <b>Prakash Chourasia</b>, Sarwan Ali, Simone Ciccolella, Gianluca Della Vedova, and Murray Patterson. “Clustering SARS-CoV-2 variants from raw high-throughput sequencing read data”. In the 11th International Conference on Computational Advances in Bio and Medical Sciences, ICCABS (2021).
+            </li>
+          </ol>
 
+          <h4 class="mt-4">Journals</h4>
+          <ol class="pubs">
+            <li>
+              Taslim Murad, <b>Prakash Chourasia</b>, Sarwan Ali, and Murray Patterson. “DANCE: Deep Learning-Assisted Analysis of Protein Sequences Using Chaos Enhanced Kaleidoscopic Images” JCB 2025
+            </li>
+            <li>
+              Sarwan Ali, Tamkanat E Ali, <b>Prakash Chourasia</b>, and Murray Patterson. “Compression and k-mer based Approach For Anticancer Peptide Analysis” TCBB (Under Review)
+            </li>
+            <li>
+              Sarwan Ali, <b>Prakash Chourasia</b>, Bipin Koirala, and Murray Patterson. “Approximate CCP-Based Protein Sequence Analysis” TCBB 2025
+              <span class="note">Impact Factor: 3.6 (2023)</span>
+            </li>
+            <li>
+              Sarwan Ali, Tamkanat E Ali, Haris Mansoor, <b>Prakash Chourasia</b>, and Murray Patterson. “Hist2Vec: A histogram and kernel-based embedding method for molecular sequence analysis” Expert Systems with Applications (2025): 126859.
+              <span class="note">Impact Factor: 7.5</span> <a href="https://www.sciencedirect.com/science/article/pii/S0957417425004816" target="_blank" rel="noopener">[PDF]</a>
+            </li>
+            <li>
+              Sarwan Ali, Madiha Shabbir, Haris Mansoor, <b>Prakash Chourasia</b> and Murray Patterson. “Elliptic Geometry-Based Kernel Matrix for Improved Biological Sequence Classification” Knowledge-Based Systems Volume 304, Nov 2024,
+              <span class="note">Impact Factor: 7.2</span> <a href="https://doi.org/10.1016/j.knosys.2024.112479" target="_blank" rel="noopener">[PDF]</a>
+            </li>
+            <li>
+              Sarwan Ali, <b>Prakash Chourasia</b>, and Murray Patterson. “When Protein Structure Embedding Meets Large Language Models” MDPI Genes 2024
+              <span class="note">Impact Factor: 3.5</span> <a href="https://www.mdpi.com/2073-4425/15/1/25" target="_blank" rel="noopener">[PDF]</a>
+            </li>
+            <li>
+              Sarwan Ali, <b>Prakash Chourasia</b>, and Murray Patterson. “From PDB Files to Protein Features: A Comparative Analysis of PDB Bind and STCRDAB datasets” Medical &amp; Biological Engineering &amp; Computing 2024
+              <span class="note">Impact Factor: 3.2</span> <a href="https://link.springer.com/article/10.1007/s11517-024-03074-3" target="_blank" rel="noopener">[PDF]</a>
+            </li>
+            <li>
+              <b>Prakash Chourasia</b>, Sarwan Ali, Simone Ciccolella, Gianluca Della Vedova, and Murray Patterson. “Reads2vec: Efficient embedding of raw high-throughput sequencing reads data.” Journal of Computational Biology 30, no. 4 (2023): 469-491
+              <span class="note">Impact Factor: 1.7</span> <a href="https://link.springer.com/chapter/10.1007/978-3-031-17531-2_11" target="_blank" rel="noopener">[PDF]</a>
+            </li>
+            <li>
+              Sarwan Ali, <b>Prakash Chourasia</b>, Zahra Tayebi, Babatunde Bello, and Murray Patterson. “ViralVectors: Compact and Scalable Alignment-free Virome Feature Generation” Medical &amp; Biological Engineering &amp; Computing 2023
+              <span class="note">Impact Factor: 3.2</span> <a href="https://arxiv.org/abs/2304.02891" target="_blank" rel="noopener">[PDF]</a>
+            </li>
+            <li>
+              Sarwan Ali, Babatunde Bello, <b>Prakash Chourasia</b>, Ria Thazhe Punathil, Yijing Zhou, and Murray Patterson. “PWM2Vec: An Efficient Embedding Approach for Viral Host Specification from Coronavirus Spike Sequences.” MDPI Biology 2022.
+              <span class="note">Impact Factor: 5.07</span> <a href="https://www.mdpi.com/2079-7737/11/3/418" target="_blank" rel="noopener">[PDF]</a>
+            </li>
+          </ol>
+        </div>
       </div>
     </div>
-  </div>
 
 
-  <!----###### Education #######-->
+    <!--########## EDUCATION ##########-->
+    <div id="education" class="container">
+      <div class="row">
+        <div class="col-md-12">
+          <h2>Education</h2>
 
-  
-  <div id="education" class="container">
-    <div class="row">
-    <div class="col-md-12">
-      <h2>Education</h2><br>
+          <div class="entry">
+            <a href="https://www.cs.gsu.edu" target="_blank" rel="noopener"><img class="entry-logo" src="images/gsu.gif" alt="Georgia State University logo" width="120" height="100"></a>
+            <h5><a href="https://www.cs.gsu.edu" target="_blank" rel="noopener">Georgia State University</a>, Atlanta GA</h5>
+            <div class="entry-details">
+              Degree: Ph.D. (2021 - present)<br>
+              Major: Computer Science<br>
+              GPA: 3.82 / 4.0
+            </div>
+          </div>
 
+          <div class="entry">
+            <a href="https://www.cs.gsu.edu" target="_blank" rel="noopener"><img class="entry-logo" src="images/gsu.gif" alt="Georgia State University logo" width="120" height="100"></a>
+            <h5><a href="https://www.cs.gsu.edu" target="_blank" rel="noopener">Georgia State University</a>, Atlanta GA</h5>
+            <div class="entry-details">
+              Degree: Master of Science (2014-2016)<br>
+              Major: Computer Science<br>
+              GPA: 3.54 / 4.0
+            </div>
+          </div>
 
-      <div id="Textcontainer" class="entry">
-          <a href="http://www.cs.gsu.edu" target="_blank"> <h5>Georgia State University Atlanta GA </a>   <a href="https://www.cs.gsu.edu" target="_blank"><img style="float: right;" src="images/gsu.gif" alt="" name="gsulogo" width="120" height="100" border="0" id="gsulogo" /></a>
-                <br>
-            Degree: Ph.D. (2021 - present)</br>
-            Major: Computer Science </br>
-            GPA  : 3.82 / 4.0 </h5>
-                  
-        <br>
+          <div class="entry">
+            <a href="https://www.ignou.ac.in/ignou/aboutignou/school/sovet/programmes/detail/428/2" target="_blank" rel="noopener"><img class="entry-logo" src="images/Ignou.png" alt="IGNOU logo" width="150" height="50"></a>
+            <h5><a href="https://www.ignou.ac.in/ignou/aboutignou/school/sovet/programmes/detail/428/2" target="_blank" rel="noopener">Indira Gandhi National Open University</a>, New Delhi India</h5>
+            <div class="entry-details">
+              Degree: Post Graduate Diploma in Information Security (2011-2014)<br>
+              Major: Information Security<br>
+              Percentage: 70.24 / 100
+            </div>
+          </div>
 
-          <a href="http://www.cs.gsu.edu" target="_blank"> <h5>Georgia State University Atlanta GA </a> <a href="https://www.cs.gsu.edu" target="_blank"><img style="float: right;" src="images/gsu.gif" alt="" name="gsulogo" width="120" height="100" border="0" id="gsulogo" /></a>
-                <br>
-              Degree: Masters Of Science (2014-2016)</br>
-              Major: Computer Science </br>
-              GPA  : 3.54 / 4.0 </h5>
-           
-        
-        <br>
-
-        <a href="http://www.ignou.ac.in/ignou/aboutignou/school/sovet/programmes/detail/428/2" target="_blank"> <h5>Indira Gandhi National Open University New Delhi India</a>  <a href="http://www.ignou.ac.in/ignou/aboutignou/school/sovet/programmes/detail/428/2" target="_blank"><img style="float: right;" src="images/Ignou.png" alt="" name="ignoulogo" width="150" height="50" border="0" id="ignoulogo" /></a>
-          <br>
-        Degree: Post Graduate Diploma in Information Security (2011-2014) </br>
-        Major: Information Security </br>
-        Percentage : 70.24 / 100  </h5>
-
-        <br>
-
-        <a href="https://www.rgpv.ac.in/" target="_blank"><h5>Rajiv Gandhi Technical University Bhopal India</a> <a href="https://www.rgpv.ac.in/" target="_blank"><img style="float: right;" src="images/rgpv.png" alt="" name="rgpvlogo" width="110" height="110" border="0" id="rgpvlogo" /></a>
-          <br>
-        Degree: Bachelors Of Engineering (2007-2011)</br>
-        Major: Information Technology </br>
-        Percentage : 70.24 / 100 </h5>
-       
+          <div class="entry">
+            <a href="https://www.rgpv.ac.in/" target="_blank" rel="noopener"><img class="entry-logo" src="images/rgpv.png" alt="RGPV logo" width="110" height="110"></a>
+            <h5><a href="https://www.rgpv.ac.in/" target="_blank" rel="noopener">Rajiv Gandhi Technical University</a>, Bhopal India</h5>
+            <div class="entry-details">
+              Degree: Bachelor of Engineering (2007-2011)<br>
+              Major: Information Technology<br>
+              Percentage: 70.40 / 100
+            </div>
+          </div>
+        </div>
       </div>
     </div>
-    </div>
-  </div>
 
-    <!--########## PROJECTS ##########-->
-    <div id = "awards" class="container">
-        <div class = "row">
-      <div class="col-md-12">
-        <h2>Honours and Awards</h2>
-        <br>
-        <table>
-          <tbody>
-             <tr>
-              <td><a href="https://mbd.gsu.edu/awards/#1570058553482-a7874b0f-fa4e" target="_blank">MBD Outstanding Fellow Award </a></td>
-              <td>&emsp;&emsp;&emsp;&emsp;</td>
-              <td>2025</td>
-            </tr>
-            <tr>
-              <td><a href="https://csds.gsu.edu/2025/04/27/department-announces-2025-student-award-winners/" target="_blank">Outstanding Graduate Student Award</a></td>
-              <td>&emsp;&emsp;&emsp;&emsp;</td>
-              <td>2025</td>
-            </tr>
-            <tr>
-              <td><a href="https://csds.gsu.edu/2025/04/27/spring-2025-fraser-travel-award-winners-announced/" target="_blank">Fraser Travel Award</a></td>
-              <td>&emsp;&emsp;&emsp;&emsp;</td>
-              <td>2025</td>
-            </tr>
-            <tr>
-              <td><a href="https://mbd.gsu.edu/phd-fellowship/" target="_blank">Molecular Basis of Disease (MBD) Ph.D. Fellowship (4 years funding for Ph.D.)</a></td>
-              <td>&emsp;&emsp;&emsp;&emsp;</td>
-              <td>2023</td>
-            </tr>
-            <tr>
-              <td>Student Travel Award [ICDM 2023, [IJCNN 2023], [ICLR 2023]]</td>
-              <td>&emsp;&emsp;&emsp;&emsp;</td>
-              <td>2023</td>
-            </tr>
-            <tr>
-              <td>President Award for Boy Scouts - Eagle Scout <br>(By Dr. APJ Abdul Kalam, Former President of India)</td>
-              <td>&emsp;&emsp;&emsp;&emsp;</td>
-              <td>2007</td>
-            </tr>
-          </tbody>
-        </table>
+    <!--########## AWARDS ##########-->
+    <div id="awards" class="container">
+      <div class="row">
+        <div class="col-md-12">
+          <h2>Honours and Awards</h2>
+          <table class="teach-table">
+            <tbody>
+              <tr>
+                <td class="course-col"><a href="https://mbd.gsu.edu/awards/#1570058553482-a7874b0f-fa4e" target="_blank" rel="noopener">MBD Outstanding Fellow Award</a></td>
+                <td class="term-col">2025</td>
+              </tr>
+              <tr>
+                <td class="course-col"><a href="https://csds.gsu.edu/2025/04/27/department-announces-2025-student-award-winners/" target="_blank" rel="noopener">Outstanding Graduate Student Award</a></td>
+                <td class="term-col">2025</td>
+              </tr>
+              <tr>
+                <td class="course-col"><a href="https://csds.gsu.edu/2025/04/27/spring-2025-fraser-travel-award-winners-announced/" target="_blank" rel="noopener">Fraser Travel Award</a></td>
+                <td class="term-col">2025</td>
+              </tr>
+              <tr>
+                <td class="course-col"><a href="https://mbd.gsu.edu/phd-fellowship/" target="_blank" rel="noopener">Molecular Basis of Disease (MBD) Ph.D. Fellowship (4 years funding for Ph.D.)</a></td>
+                <td class="term-col">2023</td>
+              </tr>
+              <tr>
+                <td class="course-col">Student Travel Award (ICDM 2023, IJCNN 2023, ICLR 2023)</td>
+                <td class="term-col">2023</td>
+              </tr>
+              <tr>
+                <td class="course-col">President Award for Boy Scouts - Eagle Scout<br>(By Dr. APJ Abdul Kalam, Former President of India)</td>
+                <td class="term-col">2007</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </div>
     </div>
-    </div>
+
     <!--########## TEACHING ##########-->
     <div id="teaching" class="container">
       <div class="row">
-      <div class="col-md-12">
-        <h2>Teaching Experience</h2><br>
-        <h4>Services</h4>
-        <ul>
-          <li>
-            Organizing committee   &emsp;&emsp;&emsp;&emsp; &emsp;&emsp;&emsp;&emsp; &emsp;&emsp;&emsp;&emsp; (XAI Section of WCCI 2024)           
-          </li>
-          <li>
-            Conference/Journal Reviewer &emsp;&emsp;&emsp;&emsp; &emsp;&emsp;&emsp;&emsp; (IJCNN 2024, ACML 2023, ISBRA 2023)
-          </li>
-        </ul>
+        <div class="col-md-12">
+          <h2>Teaching &amp; Service</h2>
 
-        <br> 
-        <h4>Teaching Experience</h4>
-        <br>
-        <h5> <u>Teaching Fellow</u> </h5>
-        <table class="teach-table">
-          <tr>
-            <td class="course-col">
-              CSC 4520/6520 Design and Analysis: Algorithms<br>
-              Instructor for a class of 60 students <a class="nav-link" href="CSC_4520_6520_Design_Analysis_Algorithms_Syllabus.pdf" target="_blank">Syllabus<i class="material-icons-outlined">open_in_new</i></a>
-            </td>
-            <td class="term-col">Spring 2026</td>
-          </tr>
-        
-          <tr>
-            <td class="course-col">
-              CSC 1302 Principles of Computer Science II<br>
-              Instructor for a class of 150 students
-            </td>
-            <td class="term-col">Spring 2022</td>
-          </tr>
-        </table>
-        <br>
-        <h5> <u>Graduate Teaching Assistant</u> </h5>
-        <table>
-          <tbody>
-             <tr>
-              <td>CSC 4850/6580: Machine Learning</td>
-              <td>&emsp;&emsp;</td>
-              <td>&emsp;&emsp;</td>
-              <td>&emsp;&emsp;</td>
-              <td>Fall 2025</td>
-            </tr>
-            <tr>  
-              <td>CSC 1301: Python Programming</td>
-              <td>&emsp;&emsp;</td>
-              <td>[Hossein Saghaeiannejad Esfahani]</td>
-              <td>&emsp;&emsp;</td>
-              <td>Spring 2024</td>
-            </tr>
-            <tr>
-             
-              <td>CSC 4370 Web Programming</td>
-              <td>&emsp;&emsp;</td>
-              <td>[Louis Henry]</td>
-              <td>&emsp;&emsp;</td>
-              <td>Spring, Summer, Fall 2023</td>
-            </tr>
-            <tr>
-            
-              <td>CSC 3320: System-Level Programming</td>
-              <td>&emsp;&emsp;</td>
-              <td>[Michael Weeks]</td>
-              <td>&emsp;&emsp;</td>
-              <td>Fall 2022</td>
-            </tr>
-            <tr>
-            
-              <td>CSC 3210: Computer Org and Programming</td>
-              <td>&emsp;&emsp;</td>
-              <td>[Xucan Chen]</td>
-              <td>&emsp;&emsp;</td>
-              <td>Fall 2021</td>
-            </tr>
-          </tbody>
-        </table>
+          <h4 class="mt-4">Services</h4>
+          <table class="teach-table">
+            <tbody>
+              <tr>
+                <td class="course-col">Organizing committee</td>
+                <td class="term-col">XAI Section of WCCI 2024</td>
+              </tr>
+              <tr>
+                <td class="course-col">Conference/Journal Reviewer</td>
+                <td class="term-col">IJCNN 2024, ACML 2023, ISBRA 2023</td>
+              </tr>
+            </tbody>
+          </table>
 
-        <!-- <h6> Graduate Teaching Assistant </h6>
+          <h4 class="mt-4">Teaching</h4>
+          <h5 class="mt-3"><u>Teaching Fellow</u></h5>
+          <table class="teach-table">
+            <tbody>
+              <tr>
+                <td class="course-col">
+                  CSC 4520/6520 Design and Analysis: Algorithms<br>
+                  Instructor for a class of 60 students &middot;
+                  <a href="CSC_4520_6520_Design_Analysis_Algorithms_Syllabus.pdf" target="_blank" rel="noopener">Syllabus<i class="material-icons-outlined" aria-hidden="true">open_in_new</i></a>
+                </td>
+                <td class="term-col">Spring 2026</td>
+              </tr>
+              <tr>
+                <td class="course-col">
+                  CSC 1302 Principles of Computer Science II<br>
+                  Instructor for a class of 150 students
+                </td>
+                <td class="term-col">Spring 2022</td>
+              </tr>
+            </tbody>
+          </table>
 
-        <ul>
-          <li><b>CSC 1301 Python Programming</b> [Instructor: [Hossein Saghaeiannejad Esfahani]]                Spring 2024</li>
-          <li><b>CSC 4370 Web Programming</b> [Instructor: [Louis Henry]]                         Spring, Summer, Fall 2023</li>
-          <li><b>CSC 3320 System-Level Programming</b> [Instructor: [Michael Weeks]]                              Fall 2022</li>
-          <li><b>CSC 3210 Computer Org and Programming</b> [Instructor: [Xucan Chen]]                             Fall 2021</li>
-        </ul> -->
-
-            <!-- Interactive Communication (InComm) Atlanta USA           Software Engineer-II        Oct 2019 - Aug 2021
-            Amerisave Mortgage Corporation Atlanta USA               Software Developer         June 2016 - Oct 2019
-            Tata Consultancy Services India                          System Engineer              Jan 2012 - June 2014 -->
-        
+          <h5 class="mt-4"><u>Graduate Teaching Assistant</u></h5>
+          <table class="teach-table">
+            <tbody>
+              <tr>
+                <td class="course-col">CSC 4850/6580: Machine Learning</td>
+                <td class="instr-col"></td>
+                <td class="term-col">Fall 2025</td>
+              </tr>
+              <tr>
+                <td class="course-col">CSC 1301: Python Programming</td>
+                <td class="instr-col">Hossein Saghaeiannejad Esfahani</td>
+                <td class="term-col">Spring 2024</td>
+              </tr>
+              <tr>
+                <td class="course-col">CSC 4370: Web Programming</td>
+                <td class="instr-col">Louis Henry</td>
+                <td class="term-col">Spring, Summer, Fall 2023</td>
+              </tr>
+              <tr>
+                <td class="course-col">CSC 3320: System-Level Programming</td>
+                <td class="instr-col">Michael Weeks</td>
+                <td class="term-col">Fall 2022</td>
+              </tr>
+              <tr>
+                <td class="course-col">CSC 3210: Computer Org and Programming</td>
+                <td class="instr-col">Xucan Chen</td>
+                <td class="term-col">Fall 2021</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </div>
     </div>
-    
-  </div>
 
-  <div id="workEx" class="container">
-    <div class="row">
-    <div class="col-md-12">
-      <h2>Work Experience</h2><br>
+    <!--########## WORK EXPERIENCE ##########-->
+    <div id="workEx" class="container">
+      <div class="row">
+        <div class="col-md-12">
+          <h2>Work Experience</h2>
 
+          <div class="entry">
+            <a href="https://www.jnj.com/" target="_blank" rel="noopener"><img class="entry-logo" src="images/j&amp;j.png" alt="Johnson &amp; Johnson logo" width="160" height="50"></a>
+            <h5><a href="https://www.jnj.com/" target="_blank" rel="noopener">Johnson &amp; Johnson</a>, Remote - Atlanta GA</h5>
+            <div class="entry-details">
+              Data Science Research Intern<br>
+              May 2024 - Aug 2024
+            </div>
+          </div>
 
-      <div id="Textcontainer" class="entry">
-          
-          <a href="https://www.jnj.com/" target="_blank"> <h5>Johnson & Johnson</a>, Remote - Atlanta GA 
-          <a href="https://www.jnj.com/" target="_blank"><img style="float: right;" src="images/j&j.png" alt="" name="jnjlogo" width="160" height="50" border="0" id="jnjlogo" /></a>
-                <br>
-                Data Science Reserach Intern</br>
-                May 2024 - Aug 2024 </h5>
-        
-        <br>    
-          <a href="https://www.incomm.com/" target="_blank"> <h5>Interactive Communication (InComm)</a>, Atlanta GA  
-            <a href="https://www.incomm.com/" target="_blank"><img style="float: right;" src="images/incomm.png" alt="" name="incommlogo" width="160" height="40" border="0" id="incommlogo" /></a>
-                <br>
-                Software Engineer-II </br>
-                Oct 2019 - Aug 2021 </h5>
-                  
-        <br>
+          <div class="entry">
+            <a href="https://www.incomm.com/" target="_blank" rel="noopener"><img class="entry-logo" src="images/incomm.png" alt="InComm logo" width="160" height="40"></a>
+            <h5><a href="https://www.incomm.com/" target="_blank" rel="noopener">Interactive Communication (InComm)</a>, Atlanta GA</h5>
+            <div class="entry-details">
+              Software Engineer-II<br>
+              Oct 2019 - Aug 2021
+            </div>
+          </div>
 
-          <a href="https://www.amerisave.com/" target="_blank"> <h5>Amerisave Mortgage Corporation </a>, Atlanta GA 
-            <a href="https://www.amerisave.com/" target="_blank"><img style="float: right;" src="images/Amerisave.png" alt="" name="ameriSavelogo" width="160" height="60" border="0" id="ameriSavelogo" /></a>
-                <br>
-                Software Developer</br>
-                June 2016 - Oct 2019 </h5>
+          <div class="entry">
+            <a href="https://www.amerisave.com/" target="_blank" rel="noopener"><img class="entry-logo" src="images/Amerisave.png" alt="Amerisave logo" width="160" height="60"></a>
+            <h5><a href="https://www.amerisave.com/" target="_blank" rel="noopener">Amerisave Mortgage Corporation</a>, Atlanta GA</h5>
+            <div class="entry-details">
+              Software Developer<br>
+              June 2016 - Oct 2019
+            </div>
+          </div>
 
-        <br>
-
-        <a href="https://www.tcs.com/" target="_blank"> <h5>Tata Consultancy Service </a>, India 
-          <a href="https://www.tcs.com/" target="_blank"><img style="float: right;" src="images/tcs.png" alt="" name="tcslogo" width="160" height="80" border="0" id="tcslogo" /></a>
-              <br>
-              System Engineer</br>
-              Jan 2011- July 2014 </h5>
-       
+          <div class="entry">
+            <a href="https://www.tcs.com/" target="_blank" rel="noopener"><img class="entry-logo" src="images/tcs.png" alt="Tata Consultancy Services logo" width="160" height="80"></a>
+            <h5><a href="https://www.tcs.com/" target="_blank" rel="noopener">Tata Consultancy Services</a>, India</h5>
+            <div class="entry-details">
+              System Engineer<br>
+              Jan 2012 - June 2014
+            </div>
+          </div>
+        </div>
       </div>
     </div>
-    </div>
-  </div>
 
-
-  <div id="news" class="container">
-    <div class="row">
-      
-      <div class="col-md-8">
-        <h2>News</h2><br>
-
-      <ul>
-        <li>
-          October 2025: Our paper (Nearest neighbor CCP-based molecular sequence analysis) got accepted for publication at IEEE TCBB 2025.
-        </li>
-        <li>
-          April 2025: Selected for Outstanding Graduate Student Award 2025 at the Department of Computer Science, Georgia State University.
-        </li>
-      </ul>
-      </div>
-      <div class="col-md-4">
-         <script type="text/javascript" id="mmvst_globe" src="//mapmyvisitors.com/globe.js?d=Tp1IixMH8afRLGsBOZgpw5rS2LcU21Gj3r3VYCfibHc"></script>
+    <!--########## NEWS ##########-->
+    <div id="news" class="container">
+      <div class="row">
+        <div class="col-md-8">
+          <h2>News</h2>
+          <ul>
+            <li>
+              October 2025: Our paper (Nearest neighbor CCP-based molecular sequence analysis) got accepted for publication at IEEE TCBB 2025.
+            </li>
+            <li>
+              April 2025: Selected for Outstanding Graduate Student Award 2025 at the Department of Computer Science, Georgia State University.
+            </li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <script type="text/javascript" id="mmvst_globe" src="https://mapmyvisitors.com/globe.js?d=Tp1IixMH8afRLGsBOZgpw5rS2LcU21Gj3r3VYCfibHc"></script>
+        </div>
       </div>
     </div>
-  </div>
 
 
-
-
-
-  <div class="container-fluid">
-    <footer class="footer text-center" >
-      <!-- <a class="material-icons" href="#mypage" data-toggle="tooltip" title="TO TOP"> -->
-        <a class="material-icons"  href="#" data-bs-toggle="tooltip" data-bs-placement="right" title="TO TOP">expand_less</a>
-        <br>
-        <span><a href="mailto:pchourasia1@student.gsu.edu" target="_blank" rel="noopener noreferrer"><i class="fas fa-envelope"></i></a></span>
-        <!-- <span><a href="https://www.twitter.com"><i class="fab
-           fa-twitter"></i></a></span> -->
-        <span><a href="https://github.com/pchourasia1" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a></span>
-        <span><a href="https://www.linkedin.com/in/prakash-chourasia-72870221/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a></span>
-        <span><a href="https://www.youtube.com/channel/UCpHg2e59dE332Cs_ADLl08g"><i class="fab fa-youtube"></i></a></span>
-      <!-- </div> -->
-        <!-- </a> -->
+    <!--########## FOOTER ##########-->
+    <footer class="footer text-center">
+      <a class="material-icons" href="#mypage" data-bs-toggle="tooltip" data-bs-placement="right" title="Back to top" aria-label="Back to top">expand_less</a>
+      <br>
+      <span><a href="mailto:pchourasia1@student.gsu.edu" aria-label="Email"><i class="fas fa-envelope"></i></a></span>
+      <span><a href="https://github.com/pchourasia1" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a></span>
+      <span><a href="https://www.linkedin.com/in/prakash-chourasia-72870221/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a></span>
+      <span><a href="https://www.youtube.com/channel/UCpHg2e59dE332Cs_ADLl08g" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a></span>
       <br><br>
-
-         <!-- <i class="fa-regular fa-copyright"></i> -->
-<span class="social">Last updated on  <span id="current_date"></span></span>
-            
-          
-      </div></div>
+      <span class="social">Last updated on <span id="current_date"></span></span>
     </footer>
-  </div>
-    <!-- Optional JavaScript; choose one of the two! -->
 
-    <!-- Option 1: Bootstrap Bundle with Popper -->
+    <!-- Bootstrap Bundle with Popper -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
     <script>
-        date = new Date(document.lastModified);
-        year = date.getFullYear();
-        month = date.getMonth() + 1;
-        day = date.getDate();
-        document.getElementById("current_date").innerHTML = month + "/" + day + "/" + year;
-        </script>
-    <!-- Option 2: Separate Popper and Bootstrap JS -->
-    <!--
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.10.2/dist/umd/popper.min.js" integrity="sha384-7+zCNj/IqJ95wo16oMtfsKbZ9ccEh31eOz1HGyDuCQ6wgnyJNSYdrPa03rtR1zdB" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.min.js" integrity="sha384-QJHtvGhmr9XOIpI6YVutG+2QOK9T+ZnN4kzFN1RtK3zEFEIsxhlmWl5/YESvpZ13" crossorigin="anonymous"></script>
-    -->    
-    <!-- <script>
+      // "Last updated" date from the file's modification time
+      (function () {
+        const d = new Date(document.lastModified);
+        document.getElementById("current_date").textContent =
+          (d.getMonth() + 1) + "/" + d.getDate() + "/" + d.getFullYear();
+      })();
+
+      // Bootstrap 5 tooltips must be initialised explicitly
+      document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(function (el) {
+        new bootstrap.Tooltip(el);
+      });
+
+      // Collapse the mobile menu after a section link is tapped
+      document.querySelectorAll('#navbarSupportedContent a.nav-link[href^="#"]').forEach(function (link) {
+        link.addEventListener('click', function () {
+          const menu = document.getElementById('navbarSupportedContent');
+          if (menu.classList.contains('show')) {
+            bootstrap.Collapse.getOrCreateInstance(menu).hide();
+          }
+        });
+      });
+    </script>
   </body>
 </html>
